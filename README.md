@@ -86,3 +86,9 @@ go run main.go
 ## 引用声明
 
 对于 Cloudflare ASN https://bgp.he.net/AS13335 ，Cloudflare IP Ranges 来自 https://www.cloudflare.com/zh-cn/ips/
+
+## Fork 补充说明
+
+下载并解压缩https://zip.baipiao.eu.org/
+
+再调用https://github.com/XIU2/CloudflareSpeedTest脚本测速
